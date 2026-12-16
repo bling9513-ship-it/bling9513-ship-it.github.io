@@ -295,8 +295,7 @@
       <a href="#method">검증 방식</a>
       <a href="#subscribe">주간 브리핑</a>
       <a href="#b2b">기업용</a>
-      <!-- TODO: 스티비 구독 페이지 URL이 생기면 href를 교체하세요 -->
-      <a class="btn btn-primary btn-sm" href="#subscribe">무료로 구독하기</a>
+      <a class="btn btn-primary btn-sm" href="https://page.stibee.com/subscriptions/536486">무료로 구독하기</a>
     </nav>
   </div>
 </header>
@@ -314,8 +313,7 @@
           추측이 아니라 근거로 읽는 보안사고 기록입니다.
         </p>
         <div class="cta-row">
-          <!-- TODO: 스티비 구독 페이지 URL이 생기면 href를 교체하세요 -->
-          <a class="btn btn-primary" href="#subscribe">무료 주간 브리핑 받기</a>
+          <a class="btn btn-primary" href="https://page.stibee.com/subscriptions/536486">무료 주간 브리핑 받기</a>
           <a class="btn btn-ghost" href="https://bling9513-ship-it.github.io/project-1/incidents.html">아카이브 검색하기</a>
         </div>
         <p class="cta-note">매주 월요일 아침 · 5분 분량 · 언제든 해지 가능</p>
@@ -473,13 +471,7 @@
       <div class="subscribe-box">
         <h3>무료 주간 브리핑 받기</h3>
         <p>이메일을 남기시면 다음 월요일 아침부터 브리핑을 보내드립니다.</p>
-        <!-- TODO: 스티비 구독 폼 연동 — action을 스티비 구독 URL로 교체하고, 아래 임시 스크립트를 제거하세요 -->
-        <form class="subscribe-form" id="subscribe-form" action="#subscribe" method="get">
-          <label for="subscribe-email">이메일 주소</label>
-          <input id="subscribe-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
-          <button class="btn btn-primary" type="submit">무료로 구독하기</button>
-        </form>
-        <p class="form-msg" id="subscribe-msg" role="status" aria-live="polite"></p>
+        <a class="btn btn-primary" href="https://page.stibee.com/subscriptions/536486" style="width:100%;text-align:center">무료로 구독하기</a>
         <p class="form-note">스팸은 보내지 않습니다. 구독 해지는 메일 하단 링크로 언제든 가능합니다.</p>
       </div>
     </div>
@@ -545,16 +537,5 @@
   </div>
 </footer>
 
-<script>
-  // TODO: 스티비 구독 폼 연동 시 이 임시 핸들러를 제거하세요.
-  // 현재는 구독 채널 준비 중 안내만 표시합니다.
-  document.getElementById('subscribe-form').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var email = document.getElementById('subscribe-email').value.trim();
-    var msg = document.getElementById('subscribe-msg');
-    if (!email) return;
-    msg.textContent = '구독 신청 채널을 준비 중입니다. 곧 이 자리에서 바로 신청하실 수 있습니다.';
-  });
-</script>
 </body>
 </html>
