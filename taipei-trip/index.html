@@ -2705,7 +2705,7 @@ function currentRouteColor() {
 }
 
 function popupContent(stop) {
-  // 정적 <template>에서 복제한다 — 팝업 안 Google 지도 링크도 파일에 적힌 <a href="https://..."> 그대로다.
+  // 정적 <template>에서 복제한다 — 팝업 안 Google 지도 링크도 파일에 적힌 정적 a href 그대로다.
   const tpl = document.getElementById('pop-tpl-' + (stop.id || ''));
   if (tpl && tpl.content && tpl.content.firstElementChild) {
     return tpl.content.firstElementChild.cloneNode(true);
